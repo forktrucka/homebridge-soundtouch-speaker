@@ -5,7 +5,7 @@ model, commit/PR naming rules, and how releases are produced.
 
 ## Local setup
 
-Requires Node.js 22 or 24.
+Requires Node.js 22.10+, 24, or 26.
 
 ```sh
 npm install      # installs deps and Git hooks (husky)
