@@ -16,7 +16,7 @@ by [@bbriatte](http://github.com/bbriatte) to work on current Homebridge
 
 ## Prerequisites
 1. [Homebridge](https://github.com/homebridge/homebridge) v1.8.0 or later (Homebridge v2 is supported)
-2. Node.js 22 or 24
+2. Node.js 22.10+, 24, or 26
 
 ## Installation
 Install through the [Homebridge UI](https://github.com/homebridge/homebridge-config-ui-x) (search for **SoundTouch Speaker**), or from the command line:
