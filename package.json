@@ -77,15 +77,17 @@
   },
   "overrides": {
     "babel-plugin-istanbul": "^8.0.2",
-    "glob": "^13.0.6",
+    "glob": "^15.0.20",
     "js-yaml": "^4.2.0",
+    "minimatch": "^11.0.31",
     "q": "^1.5.1",
     "undici": ">=6.27.0"
   },
   "resolutions": {
     "babel-plugin-istanbul": "^8.0.2",
-    "glob": "^13.0.6",
+    "glob": "^15.0.20",
     "js-yaml": "^4.2.0",
+    "minimatch": "^11.0.31",
     "q": "^1.5.1",
     "undici": ">=6.27.0"
   },
